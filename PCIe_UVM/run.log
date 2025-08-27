@@ -1,0 +1,1557 @@
+# vsim work.top "+UVM_VERBOSITY+UVM_LOW" -l run.log 
+# Start time: 15:52:19 on Mar 11,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.pcie_interface(fast)
+# Loading work.top_module_register(fast)
+# Loading work.scrambler(fast)
+# Loading work.encoder(fast)
+# Loading work.ten_bit_piso(fast)
+# Loading work.ten_bit_sipo(fast)
+# Loading work.decoder(fast)
+# Loading work.descrambler(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.pcie_interface(fast)
+# Loading C:/questasim64_10.7c/uvm-1.1d\win64\uvm_dpi.dll
+# No matches
+cd {F:\Projects\PCIe\code\hvl}
+# Cannot change directory while a simulation is in progress.
+# Use the "quit -sim" command to unload the design first.
+quit -sim
+# End time: 16:26:23 on Mar 11,2025, Elapsed time: 0:34:04
+# Errors: 1, Warnings: 0
+cd {F:\Projects\PCIe\code\hvl}
+do run.do
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 16:27:01 on Mar 11,2025
+# vlog -reportprogress 300 top.sv "+acc" "+cover" 
+# ** Note: (vlog-2286) top.sv(1): Using implicit +incdir+C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# ** Error: top.sv(18): Cannot find `include file "pcie_rtl.sv" in directories:
+#     C:/questasim64_10.7c/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# End time: 16:27:02 on Mar 11,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+# ** Error: C:/questasim64_10.7c/win64/vlog failed.
+# Error in macro ./run.do line 8
+# C:/questasim64_10.7c/win64/vlog failed.
+#     while executing
+# "vlog  top.sv +acc +cover  "
+cd {F:\Projects\PCIe\code}
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 16:28:13 on Mar 11,2025
+# vlog -reportprogress 300 top.sv "+acc" "+cover" 
+# ** Note: (vlog-2286) top.sv(1): Using implicit +incdir+C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# -- Compiling package top_sv_unit
+# -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+# -- Compiling interface pcie_interface
+# -- Compiling module scrambler
+# -- Compiling module encoder
+# -- Compiling module ten_bit_piso
+# -- Compiling module ten_bit_sipo
+# -- Compiling module decoder
+# -- Compiling module descrambler
+# -- Compiling module top_module_register
+# -- Compiling module pcie_assertion
+# -- Compiling module top
+# 
+# Top level modules:
+# 	pcie_assertion
+# 	top
+# End time: 16:28:15 on Mar 11,2025, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+# vsim work.top "+UVM_VERBOSITY+UVM_MEDIUM" -l run.log 
+# Start time: 16:28:15 on Mar 11,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.pcie_interface(fast)
+# Loading work.top_module_register(fast)
+# Loading work.scrambler(fast)
+# Loading work.encoder(fast)
+# Loading work.ten_bit_piso(fast)
+# Loading work.ten_bit_sipo(fast)
+# Loading work.decoder(fast)
+# Loading work.descrambler(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.pcie_interface(fast)
+# Loading C:/questasim64_10.7c/uvm-1.1d\win64\uvm_dpi.dll
+# No matches
+cd {F:\Projects\PCIe\code}
+# Cannot change directory while a simulation is in progress.
+# Use the "quit -sim" command to unload the design first.
+quit -sim
+# End time: 17:38:43 on Mar 11,2025, Elapsed time: 1:10:28
+# Errors: 1, Warnings: 0
+cd {F:\Projects\PCIe\code}
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 17:38:53 on Mar 11,2025
+# vlog -reportprogress 300 top.sv "+acc" "+cover" 
+# ** Note: (vlog-2286) top.sv(1): Using implicit +incdir+C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# ** Error: ** while parsing file included at top.sv(13)
+# ** at subscriber.sv(20): (vlog-2730) Undefined variable: 'pot'.
+# End time: 17:38:54 on Mar 11,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+# ** Error: C:/questasim64_10.7c/win64/vlog failed.
+# Error in macro ./run.do line 8
+# C:/questasim64_10.7c/win64/vlog failed.
+#     while executing
+# "vlog  top.sv +acc +cover  "
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 17:39:49 on Mar 11,2025
+# vlog -reportprogress 300 top.sv "+acc" "+cover" 
+# ** Note: (vlog-2286) top.sv(1): Using implicit +incdir+C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# -- Compiling package top_sv_unit
+# -- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+# -- Compiling interface pcie_interface
+# -- Compiling module scrambler
+# -- Compiling module encoder
+# -- Compiling module ten_bit_piso
+# -- Compiling module ten_bit_sipo
+# -- Compiling module decoder
+# -- Compiling module descrambler
+# -- Compiling module top_module_register
+# -- Compiling module pcie_assertion
+# -- Compiling module top
+# 
+# Top level modules:
+# 	pcie_assertion
+# 	top
+# End time: 17:39:50 on Mar 11,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim work.top "+UVM_VERBOSITY+UVM_MEDIUM" -l run.log 
+# Start time: 17:39:50 on Mar 11,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# Loading sv_std.std
+# Loading mtiUvm.uvm_pkg
+# Loading work.top_sv_unit(fast)
+# Loading work.top(fast)
+# Loading work.pcie_interface(fast)
+# Loading work.top_module_register(fast)
+# Loading work.scrambler(fast)
+# Loading work.encoder(fast)
+# Loading work.ten_bit_piso(fast)
+# Loading work.ten_bit_sipo(fast)
+# Loading work.decoder(fast)
+# Loading work.descrambler(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.pcie_interface(fast)
+# Loading C:/questasim64_10.7c/uvm-1.1d\win64\uvm_dpi.dll
+# No matches
+add wave -position insertpoint sim:/top/*
+add wave -position insertpoint sim:/top/intf/*
+run -all
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(215) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(216) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test test...
+# UVM_INFO test.sv(15) @ 0: uvm_test_top [test] message is from test build phase with low
+# ** Warning: (vsim-3881) subscriber.sv(26): Sign-and-Width conversion applied in bin 'b1' for Coverpoint 'cp01'. Value '-30' changed to '0 (minimum)' value.
+#    Time: 0 ns  Iteration: 7  Region: /uvm_pkg::uvm_phase::m_run_phases
+# ** Warning: (vsim-3882) subscriber.sv(26): Out of bounds value range in bin 'b1' for Coverpoint 'cp01' converted to nearest valid bounded range of [0:30].
+#    Time: 0 ns  Iteration: 7  Region: /uvm_pkg::uvm_phase::m_run_phases
+# ** Warning: (vsim-3881) subscriber.sv(28): Sign-and-Width conversion applied in bin 'b3' for Coverpoint 'cp01'. Value '-100' changed to '0 (minimum)' value.
+#    Time: 0 ns  Iteration: 7  Region: /uvm_pkg::uvm_phase::m_run_phases
+# ** Warning: (vsim-3882) subscriber.sv(28): Out of bounds value range in bin 'b3' for Coverpoint 'cp01' converted to nearest valid bounded range of [0:200].
+#    Time: 0 ns  Iteration: 7  Region: /uvm_pkg::uvm_phase::m_run_phases
+# UVM_INFO environment.sv(17) @ 0: uvm_test_top.env [environment] message from environment build phase
+# UVM_INFO a_agent.sv(17) @ 0: uvm_test_top.env.a_agt [a_agent] Message from a_agent build phase
+# UVM_INFO a_monitor.sv(20) @ 0: uvm_test_top.env.a_agt.a_mon [a_monitor] message from a_monitor build phase
+# UVM_INFO driver.sv(15) @ 0: uvm_test_top.env.a_agt.dvr [driver] messagefrom driver build phase
+# UVM_INFO p_agent.sv(13) @ 0: uvm_test_top.env.p_agt [p_agent] message from p_agent build phase
+# UVM_INFO p_monitor.sv(19) @ 0: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor build phase
+# UVM_INFO scoreboard.sv(25) @ 0: uvm_test_top.env.scbd [scoreboard] message is from scoreboard build phase with low
+# UVM_INFO a_agent.sv(23) @ 0: uvm_test_top.env.a_agt [a_agent] message from a_agent connect phase
+# UVM_INFO @ 0: reporter [UVMTOP] UVM testbench topology:
+# ---------------------------------------------------------------
+# Name                       Type                     Size  Value
+# ---------------------------------------------------------------
+# uvm_test_top               test                     -     @471 
+#   env                      environment              -     @478 
+#     a_agt                  a_agent                  -     @485 
+#       a_mon                a_monitor                -     @577 
+#         port_1             uvm_analysis_port        -     @584 
+#       dvr                  driver                   -     @554 
+#         rsp_port           uvm_analysis_port        -     @569 
+#         seq_item_port      uvm_seq_item_pull_port   -     @561 
+#       sqr                  sequencer                -     @592 
+#         rsp_export         uvm_analysis_export      -     @599 
+#         seq_item_export    uvm_seq_item_pull_imp    -     @693 
+#         arbitration_queue  array                    0     -    
+#         lock_queue         array                    0     -    
+#         num_last_reqs      integral                 32    'd1  
+#         num_last_rsps      integral                 32    'd1  
+#     p_agt                  p_agent                  -     @492 
+#       p_mon                p_monitor                -     @713 
+#         port_2             uvm_analysis_port        -     @720 
+#     scbd                   scoreboard               -     @499 
+#       after_export         uvm_analysis_imp_after   -     @514 
+#       before_export        uvm_analysis_imp_before  -     @506 
+#       pcie_sub             pcie_subscriber          -     @530 
+#         analysis_imp       uvm_analysis_imp         -     @537 
+#         sub_recv           uvm_analysis_imp         -     @545 
+# ---------------------------------------------------------------
+# 
+# UVM_INFO environment.sv(29) @ 0: uvm_test_top.env [environment] message from environment end_of_elaboration phase
+# UVM_INFO environment.sv(34) @ 0: uvm_test_top.env [environment] message from environment run phase
+# UVM_INFO scoreboard.sv(39) @ 0: uvm_test_top.env.scbd [scbd] ref_data = 0, dut_data = 0
+# UVM_INFO scoreboard.sv(40) @ 0: uvm_test_top.env.scbd [scbd] ----------- TEST PASSED ----------
+# UVM_INFO scoreboard.sv(48) @ 0: uvm_test_top.env.scbd [scoreboard] message from scoreboard run phase
+# UVM_INFO subscriber.sv(88) @ 0: uvm_test_top.env.scbd.pcie_sub [pcie_subscriber] coverage=45.833333
+# UVM_INFO p_agent.sv(18) @ 0: uvm_test_top.env.p_agt [p_agent] message from p_agent run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b11111100                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b1001000                     
+#   begin_time                   time           64    0                             
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b11111100                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b1001000                     
+#   begin_time                   time           64    0                             
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 6: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 252, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 72
+# UVM_INFO a_monitor.sv(37) @ 6: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 252, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# -------------------------------------------
+# Name         Type           Size  Value    
+# -------------------------------------------
+# req          pcie_seq_item  -     @728     
+#   shift_en   integral       1     'b0      
+#   par_en     integral       1     'b0      
+#   scram_en   integral       1     'b0      
+#   scram_rst  integral       1     'b0      
+#   pin        integral       8     'b0      
+#   l          integral       1     'b0      
+#   k_pin      integral       1     'b0      
+#   de_en      integral       1     'b0      
+#   de_rst     integral       1     'b0      
+#   pot        integral       8     'b1001000
+# -------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 6: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 72
+# UVM_INFO driver.sv(39) @ 7: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 7: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b11010000                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b11001010                    
+#   begin_time                   time           64    7                             
+#   end_time                     time           64    7                             
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b11010000                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b11001010                    
+#   begin_time                   time           64    7                             
+#   end_time                     time           64    7                             
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 16: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 208, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 202
+# --------------------------------------------
+# Name         Type           Size  Value     
+# --------------------------------------------
+# req          pcie_seq_item  -     @728      
+#   shift_en   integral       1     'b0       
+#   par_en     integral       1     'b0       
+#   scram_en   integral       1     'b0       
+#   scram_rst  integral       1     'b0       
+#   pin        integral       8     'b0       
+#   l          integral       1     'b0       
+#   k_pin      integral       1     'b0       
+#   de_en      integral       1     'b0       
+#   de_rst     integral       1     'b0       
+#   pot        integral       8     'b11001010
+# --------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 16: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 202
+# UVM_INFO a_monitor.sv(37) @ 16: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 208, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# UVM_INFO driver.sv(39) @ 17: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 17: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b1110000                     
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b101100                      
+#   begin_time                   time           64    17                            
+#   end_time                     time           64    17                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b1110000                     
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b101100                      
+#   begin_time                   time           64    17                            
+#   end_time                     time           64    17                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 26: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 112, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 44
+# UVM_INFO a_monitor.sv(37) @ 26: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 112, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# ------------------------------------------
+# Name         Type           Size  Value   
+# ------------------------------------------
+# req          pcie_seq_item  -     @728    
+#   shift_en   integral       1     'b0     
+#   par_en     integral       1     'b0     
+#   scram_en   integral       1     'b0     
+#   scram_rst  integral       1     'b0     
+#   pin        integral       8     'b0     
+#   l          integral       1     'b0     
+#   k_pin      integral       1     'b0     
+#   de_en      integral       1     'b0     
+#   de_rst     integral       1     'b0     
+#   pot        integral       8     'b101100
+# ------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 26: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 44
+# UVM_INFO driver.sv(39) @ 27: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 27: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b11010011                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b1100101                     
+#   begin_time                   time           64    27                            
+#   end_time                     time           64    27                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b11010011                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b1100101                     
+#   begin_time                   time           64    27                            
+#   end_time                     time           64    27                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 36: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 211, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 101
+# -------------------------------------------
+# Name         Type           Size  Value    
+# -------------------------------------------
+# req          pcie_seq_item  -     @728     
+#   shift_en   integral       1     'b0      
+#   par_en     integral       1     'b0      
+#   scram_en   integral       1     'b0      
+#   scram_rst  integral       1     'b0      
+#   pin        integral       8     'b0      
+#   l          integral       1     'b0      
+#   k_pin      integral       1     'b0      
+#   de_en      integral       1     'b0      
+#   de_rst     integral       1     'b0      
+#   pot        integral       8     'b1100101
+# -------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 36: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 101
+# UVM_INFO a_monitor.sv(37) @ 36: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 211, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# UVM_INFO driver.sv(39) @ 37: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 37: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b1100010                     
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b1000                        
+#   begin_time                   time           64    37                            
+#   end_time                     time           64    37                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b1100010                     
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b1000                        
+#   begin_time                   time           64    37                            
+#   end_time                     time           64    37                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 46: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 98, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 8
+# UVM_INFO a_monitor.sv(37) @ 46: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 98, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# ----------------------------------------
+# Name         Type           Size  Value 
+# ----------------------------------------
+# req          pcie_seq_item  -     @728  
+#   shift_en   integral       1     'b0   
+#   par_en     integral       1     'b0   
+#   scram_en   integral       1     'b0   
+#   scram_rst  integral       1     'b0   
+#   pin        integral       8     'b0   
+#   l          integral       1     'b0   
+#   k_pin      integral       1     'b0   
+#   de_en      integral       1     'b0   
+#   de_rst     integral       1     'b0   
+#   pot        integral       8     'b1000
+# ----------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 46: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 8
+# UVM_INFO driver.sv(39) @ 47: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 47: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b10111111                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b10011001                    
+#   begin_time                   time           64    47                            
+#   end_time                     time           64    47                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b10111111                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b10011001                    
+#   begin_time                   time           64    47                            
+#   end_time                     time           64    47                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 56: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 191, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 153
+# --------------------------------------------
+# Name         Type           Size  Value     
+# --------------------------------------------
+# req          pcie_seq_item  -     @728      
+#   shift_en   integral       1     'b0       
+#   par_en     integral       1     'b0       
+#   scram_en   integral       1     'b0       
+#   scram_rst  integral       1     'b0       
+#   pin        integral       8     'b0       
+#   l          integral       1     'b0       
+#   k_pin      integral       1     'b0       
+#   de_en      integral       1     'b0       
+#   de_rst     integral       1     'b0       
+#   pot        integral       8     'b10011001
+# --------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 56: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 153
+# UVM_INFO a_monitor.sv(37) @ 56: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 191, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# UVM_INFO driver.sv(39) @ 57: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 57: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b10010010                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b1000100                     
+#   begin_time                   time           64    57                            
+#   end_time                     time           64    57                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b10010010                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b1000100                     
+#   begin_time                   time           64    57                            
+#   end_time                     time           64    57                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 66: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 146, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 68
+# UVM_INFO a_monitor.sv(37) @ 66: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 146, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# -------------------------------------------
+# Name         Type           Size  Value    
+# -------------------------------------------
+# req          pcie_seq_item  -     @728     
+#   shift_en   integral       1     'b0      
+#   par_en     integral       1     'b0      
+#   scram_en   integral       1     'b0      
+#   scram_rst  integral       1     'b0      
+#   pin        integral       8     'b0      
+#   l          integral       1     'b0      
+#   k_pin      integral       1     'b0      
+#   de_en      integral       1     'b0      
+#   de_rst     integral       1     'b0      
+#   pot        integral       8     'b1000100
+# -------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 66: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 68
+# UVM_INFO driver.sv(39) @ 67: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 67: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b110100                      
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b110000                      
+#   begin_time                   time           64    67                            
+#   end_time                     time           64    67                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b110100                      
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b110000                      
+#   begin_time                   time           64    67                            
+#   end_time                     time           64    67                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 76: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 52, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 48
+# ------------------------------------------
+# Name         Type           Size  Value   
+# ------------------------------------------
+# req          pcie_seq_item  -     @728    
+#   shift_en   integral       1     'b0     
+#   par_en     integral       1     'b0     
+#   scram_en   integral       1     'b0     
+#   scram_rst  integral       1     'b0     
+#   pin        integral       8     'b0     
+#   l          integral       1     'b0     
+#   k_pin      integral       1     'b0     
+#   de_en      integral       1     'b0     
+#   de_rst     integral       1     'b0     
+#   pot        integral       8     'b110000
+# ------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 76: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 48
+# UVM_INFO a_monitor.sv(37) @ 76: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 52, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# UVM_INFO driver.sv(39) @ 77: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 77: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b101011                      
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b1011110                     
+#   begin_time                   time           64    77                            
+#   end_time                     time           64    77                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b101011                      
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b1011110                     
+#   begin_time                   time           64    77                            
+#   end_time                     time           64    77                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 86: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 43, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 94
+# UVM_INFO a_monitor.sv(37) @ 86: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 43, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# -------------------------------------------
+# Name         Type           Size  Value    
+# -------------------------------------------
+# req          pcie_seq_item  -     @728     
+#   shift_en   integral       1     'b0      
+#   par_en     integral       1     'b0      
+#   scram_en   integral       1     'b0      
+#   scram_rst  integral       1     'b0      
+#   pin        integral       8     'b0      
+#   l          integral       1     'b0      
+#   k_pin      integral       1     'b0      
+#   de_en      integral       1     'b0      
+#   de_rst     integral       1     'b0      
+#   pot        integral       8     'b1011110
+# -------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 86: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 94
+# UVM_INFO driver.sv(39) @ 87: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 87: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b100011                      
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b10010110                    
+#   begin_time                   time           64    87                            
+#   end_time                     time           64    87                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b100011                      
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b10010110                    
+#   begin_time                   time           64    87                            
+#   end_time                     time           64    87                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 96: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 35, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 150
+# --------------------------------------------
+# Name         Type           Size  Value     
+# --------------------------------------------
+# req          pcie_seq_item  -     @728      
+#   shift_en   integral       1     'b0       
+#   par_en     integral       1     'b0       
+#   scram_en   integral       1     'b0       
+#   scram_rst  integral       1     'b0       
+#   pin        integral       8     'b0       
+#   l          integral       1     'b0       
+#   k_pin      integral       1     'b0       
+#   de_en      integral       1     'b0       
+#   de_rst     integral       1     'b0       
+#   pot        integral       8     'b10010110
+# --------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 96: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 150
+# UVM_INFO a_monitor.sv(37) @ 96: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 35, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# UVM_INFO driver.sv(39) @ 97: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 97: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b1000110                     
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b10101111                    
+#   begin_time                   time           64    97                            
+#   end_time                     time           64    97                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b1000110                     
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b10101111                    
+#   begin_time                   time           64    97                            
+#   end_time                     time           64    97                            
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 106: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 70, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 175
+# UVM_INFO a_monitor.sv(37) @ 106: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 70, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# --------------------------------------------
+# Name         Type           Size  Value     
+# --------------------------------------------
+# req          pcie_seq_item  -     @728      
+#   shift_en   integral       1     'b0       
+#   par_en     integral       1     'b0       
+#   scram_en   integral       1     'b0       
+#   scram_rst  integral       1     'b0       
+#   pin        integral       8     'b0       
+#   l          integral       1     'b0       
+#   k_pin      integral       1     'b0       
+#   de_en      integral       1     'b0       
+#   de_rst     integral       1     'b0       
+#   pot        integral       8     'b10101111
+# --------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 106: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 175
+# UVM_INFO driver.sv(39) @ 107: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 107: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b10111                       
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b11111000                    
+#   begin_time                   time           64    107                           
+#   end_time                     time           64    107                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b10111                       
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b11111000                    
+#   begin_time                   time           64    107                           
+#   end_time                     time           64    107                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 116: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 23, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 248
+# --------------------------------------------
+# Name         Type           Size  Value     
+# --------------------------------------------
+# req          pcie_seq_item  -     @728      
+#   shift_en   integral       1     'b0       
+#   par_en     integral       1     'b0       
+#   scram_en   integral       1     'b0       
+#   scram_rst  integral       1     'b0       
+#   pin        integral       8     'b0       
+#   l          integral       1     'b0       
+#   k_pin      integral       1     'b0       
+#   de_en      integral       1     'b0       
+#   de_rst     integral       1     'b0       
+#   pot        integral       8     'b11111000
+# --------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 116: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 248
+# UVM_INFO a_monitor.sv(37) @ 116: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 23, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# UVM_INFO driver.sv(39) @ 117: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 117: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b10100100                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b10100100                    
+#   begin_time                   time           64    117                           
+#   end_time                     time           64    117                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b10100100                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b10100100                    
+#   begin_time                   time           64    117                           
+#   end_time                     time           64    117                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 126: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 164, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 164
+# UVM_INFO a_monitor.sv(37) @ 126: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 164, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# --------------------------------------------
+# Name         Type           Size  Value     
+# --------------------------------------------
+# req          pcie_seq_item  -     @728      
+#   shift_en   integral       1     'b0       
+#   par_en     integral       1     'b0       
+#   scram_en   integral       1     'b0       
+#   scram_rst  integral       1     'b0       
+#   pin        integral       8     'b0       
+#   l          integral       1     'b0       
+#   k_pin      integral       1     'b0       
+#   de_en      integral       1     'b0       
+#   de_rst     integral       1     'b0       
+#   pot        integral       8     'b10100100
+# --------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 126: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 164
+# UVM_INFO driver.sv(39) @ 127: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 127: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b1101100                     
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b10001000                    
+#   begin_time                   time           64    127                           
+#   end_time                     time           64    127                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b1101100                     
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b10001000                    
+#   begin_time                   time           64    127                           
+#   end_time                     time           64    127                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 136: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 108, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 136
+# --------------------------------------------
+# Name         Type           Size  Value     
+# --------------------------------------------
+# req          pcie_seq_item  -     @728      
+#   shift_en   integral       1     'b0       
+#   par_en     integral       1     'b0       
+#   scram_en   integral       1     'b0       
+#   scram_rst  integral       1     'b0       
+#   pin        integral       8     'b0       
+#   l          integral       1     'b0       
+#   k_pin      integral       1     'b0       
+#   de_en      integral       1     'b0       
+#   de_rst     integral       1     'b0       
+#   pot        integral       8     'b10001000
+# --------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 136: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 136
+# UVM_INFO a_monitor.sv(37) @ 136: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 108, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# UVM_INFO driver.sv(39) @ 137: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 137: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b1110                        
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b11011100                    
+#   begin_time                   time           64    137                           
+#   end_time                     time           64    137                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b1110                        
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b11011100                    
+#   begin_time                   time           64    137                           
+#   end_time                     time           64    137                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 146: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 14, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 220
+# UVM_INFO a_monitor.sv(37) @ 146: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 14, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# --------------------------------------------
+# Name         Type           Size  Value     
+# --------------------------------------------
+# req          pcie_seq_item  -     @728      
+#   shift_en   integral       1     'b0       
+#   par_en     integral       1     'b0       
+#   scram_en   integral       1     'b0       
+#   scram_rst  integral       1     'b0       
+#   pin        integral       8     'b0       
+#   l          integral       1     'b0       
+#   k_pin      integral       1     'b0       
+#   de_en      integral       1     'b0       
+#   de_rst     integral       1     'b0       
+#   pot        integral       8     'b11011100
+# --------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 146: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 220
+# UVM_INFO driver.sv(39) @ 147: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 147: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b10010111                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b101010                      
+#   begin_time                   time           64    147                           
+#   end_time                     time           64    147                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b10010111                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b101010                      
+#   begin_time                   time           64    147                           
+#   end_time                     time           64    147                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 156: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 151, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 42
+# ------------------------------------------
+# Name         Type           Size  Value   
+# ------------------------------------------
+# req          pcie_seq_item  -     @728    
+#   shift_en   integral       1     'b0     
+#   par_en     integral       1     'b0     
+#   scram_en   integral       1     'b0     
+#   scram_rst  integral       1     'b0     
+#   pin        integral       8     'b0     
+#   l          integral       1     'b0     
+#   k_pin      integral       1     'b0     
+#   de_en      integral       1     'b0     
+#   de_rst     integral       1     'b0     
+#   pot        integral       8     'b101010
+# ------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 156: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 42
+# UVM_INFO a_monitor.sv(37) @ 156: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 151, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# UVM_INFO driver.sv(39) @ 157: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 157: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b1000001                     
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b1011101                     
+#   begin_time                   time           64    157                           
+#   end_time                     time           64    157                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b1000001                     
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b1011101                     
+#   begin_time                   time           64    157                           
+#   end_time                     time           64    157                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 166: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 65, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 93
+# UVM_INFO a_monitor.sv(37) @ 166: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 65, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# -------------------------------------------
+# Name         Type           Size  Value    
+# -------------------------------------------
+# req          pcie_seq_item  -     @728     
+#   shift_en   integral       1     'b0      
+#   par_en     integral       1     'b0      
+#   scram_en   integral       1     'b0      
+#   scram_rst  integral       1     'b0      
+#   pin        integral       8     'b0      
+#   l          integral       1     'b0      
+#   k_pin      integral       1     'b0      
+#   de_en      integral       1     'b0      
+#   de_rst     integral       1     'b0      
+#   pot        integral       8     'b1011101
+# -------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 166: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 93
+# UVM_INFO driver.sv(39) @ 167: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 167: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b111110                      
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b111100                      
+#   begin_time                   time           64    167                           
+#   end_time                     time           64    167                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b111110                      
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b111100                      
+#   begin_time                   time           64    167                           
+#   end_time                     time           64    167                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 176: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 62, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 60
+# ------------------------------------------
+# Name         Type           Size  Value   
+# ------------------------------------------
+# req          pcie_seq_item  -     @728    
+#   shift_en   integral       1     'b0     
+#   par_en     integral       1     'b0     
+#   scram_en   integral       1     'b0     
+#   scram_rst  integral       1     'b0     
+#   pin        integral       8     'b0     
+#   l          integral       1     'b0     
+#   k_pin      integral       1     'b0     
+#   de_en      integral       1     'b0     
+#   de_rst     integral       1     'b0     
+#   pot        integral       8     'b111100
+# ------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 176: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 60
+# UVM_INFO a_monitor.sv(37) @ 176: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 62, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# UVM_INFO driver.sv(39) @ 177: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 177: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b10101111                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b1101000                     
+#   begin_time                   time           64    177                           
+#   end_time                     time           64    177                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b10101111                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b1101000                     
+#   begin_time                   time           64    177                           
+#   end_time                     time           64    177                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 186: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 175, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 104
+# UVM_INFO a_monitor.sv(37) @ 186: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 175, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# -------------------------------------------
+# Name         Type           Size  Value    
+# -------------------------------------------
+# req          pcie_seq_item  -     @728     
+#   shift_en   integral       1     'b0      
+#   par_en     integral       1     'b0      
+#   scram_en   integral       1     'b0      
+#   scram_rst  integral       1     'b0      
+#   pin        integral       8     'b0      
+#   l          integral       1     'b0      
+#   k_pin      integral       1     'b0      
+#   de_en      integral       1     'b0      
+#   de_rst     integral       1     'b0      
+#   pot        integral       8     'b1101000
+# -------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 186: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 104
+# UVM_INFO driver.sv(39) @ 187: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 187: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b10101000                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b11111110                    
+#   begin_time                   time           64    187                           
+#   end_time                     time           64    187                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# ----------------------------------------------------------------------------------
+# Name                           Type           Size  Value                         
+# ----------------------------------------------------------------------------------
+# req[i]=null                    pcie_seq_item  -     @740                          
+#   shift_en                     integral       1     'b0                           
+#   par_en                       integral       1     'b0                           
+#   scram_en                     integral       1     'b0                           
+#   scram_rst                    integral       1     'b0                           
+#   pin                          integral       8     'b10101000                    
+#   l                            integral       1     'b0                           
+#   k_pin                        integral       1     'b0                           
+#   de_en                        integral       1     'b0                           
+#   de_rst                       integral       1     'b0                           
+#   pot                          integral       8     'b11111110                    
+#   begin_time                   time           64    187                           
+#   end_time                     time           64    187                           
+#   depth                        int            32    'd2                           
+#   parent sequence (name)       string         3     seq                           
+#   parent sequence (full name)  string         30    uvm_test_top.env.a_agt.sqr.seq
+#   sequencer                    string         26    uvm_test_top.env.a_agt.sqr    
+# ----------------------------------------------------------------------------------
+# UVM_INFO driver.sv(36) @ 196: uvm_test_top.env.a_agt.dvr [driver] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 168, l = 0, k_pin = 0, de_en = 0, de_rst = 0, pot = 254
+# --------------------------------------------
+# Name         Type           Size  Value     
+# --------------------------------------------
+# req          pcie_seq_item  -     @728      
+#   shift_en   integral       1     'b0       
+#   par_en     integral       1     'b0       
+#   scram_en   integral       1     'b0       
+#   scram_rst  integral       1     'b0       
+#   pin        integral       8     'b0       
+#   l          integral       1     'b0       
+#   k_pin      integral       1     'b0       
+#   de_en      integral       1     'b0       
+#   de_rst     integral       1     'b0       
+#   pot        integral       8     'b11111110
+# --------------------------------------------
+# UVM_INFO p_monitor.sv(29) @ 196: uvm_test_top.env.p_agt.p_mon [p_monitor] pot = 254
+# UVM_INFO a_monitor.sv(37) @ 196: uvm_test_top.env.a_agt.a_mon [a_monitor] shift_en = 0, par_en = 0, scram_en = 0, scram_rst = 0, pin = 168, l = 0, k_pin = 0, de_en = 0, de_rst = 0
+# UVM_INFO driver.sv(39) @ 197: uvm_test_top.env.a_agt.dvr [driver] message from driver build phase
+# UVM_INFO p_monitor.sv(31) @ 197: uvm_test_top.env.p_agt.p_mon [p_monitor] message from p_monitor run phase
+# UVM_INFO test.sv(28) @ 197: uvm_test_top [test] message is from test run phase with low
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 197: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  122
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UVMTOP]     1
+# [a_agent]     2
+# [a_monitor]    21
+# [driver]    41
+# [environment]     3
+# [p_agent]     2
+# [p_monitor]    41
+# [pcie_subscriber]     1
+# [scbd]     2
+# [scoreboard]     2
+# [test]     2
+# ** Note: $finish    : C:/questasim64_10.7c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh(430)
+#    Time: 197 ns  Iteration: 60  Instance: /top
+# 1
+# Break in Task uvm_pkg/uvm_root::run_test at C:/questasim64_10.7c/win64/../verilog_src/uvm-1.1d/src/base/uvm_root.svh line 430
+# A time value could not be extracted from the current line
+# A time value could not be extracted from the current line
+# A time value could not be extracted from the current line
+# A time value could not be extracted from the current line
+quit -sim
+# End time: 17:54:47 on Mar 11,2025, Elapsed time: 0:14:57
+# Errors: 0, Warnings: 4
+cd {F:\Projects\PCIe\code}
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 17:55:01 on Mar 11,2025
+# vlog -reportprogress 300 top.sv "+acc" "+cover" 
+# ** Note: (vlog-2286) top.sv(1): Using implicit +incdir+C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# ** Error: top.sv(20): Cannot find `include file "scrambling_test.v" in directories:
+#     C:/questasim64_10.7c/ovm-2.1.2/../verilog_src/ovm-2.1.2/src, C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src
+# End time: 17:55:02 on Mar 11,2025, Elapsed time: 0:00:01
+# Errors: 1, Warnings: 0
+# ** Error: C:/questasim64_10.7c/win64/vlog failed.
+# Error in macro ./run.do line 8
+# C:/questasim64_10.7c/win64/vlog failed.
+#     while executing
+# "vlog  top.sv +acc +cover  "
+cd {F:\Projects\PCIe\code}
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 17:57:23 on Mar 11,2025
+# vlog -reportprogress 300 top.sv "+acc" "+cover" 
+# ** Note: (vlog-2286) top.sv(1): Using implicit +incdir+C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# ** Error: (vlog-13067) scrambling_test.sv(24:35): Syntax error, unexpected non-printable character with the hex value '0xe2'.
+# ** Error: (vlog-13067) scrambling_test.sv(24:36): Syntax error, unexpected non-printable character with the hex value '0x80'.
+# ** Error: (vlog-13067) scrambling_test.sv(24:37): Syntax error, unexpected non-printable character with the hex value '0x99'.
+# ** Error: (vlog-13069) ** while parsing file included at top.sv(20)
+# ** at scrambling_test.sv(24): near "b10101010": syntax error, unexpected IDENTIFIER.
+# End time: 17:57:23 on Mar 11,2025, Elapsed time: 0:00:00
+# Errors: 4, Warnings: 0
+# ** Error: C:/questasim64_10.7c/win64/vlog failed.
+# Error in macro ./run.do line 8
+# C:/questasim64_10.7c/win64/vlog failed.
+#     while executing
+# "vlog  top.sv +acc +cover  "
+cd {F:\Projects\PCIe\code}
+do run.do
+# ** Warning: (vlib-34) Library already exists at "work".
+# QuestaSim-64 vlog 10.7c Compiler 2018.08 Aug 18 2018
+# Start time: 17:58:25 on Mar 11,2025
+# vlog -reportprogress 300 top.sv "+acc" "+cover" 
+# ** Note: (vlog-2286) top.sv(1): Using implicit +incdir+C:/questasim64_10.7c/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+# ** Error: (vlog-13067) scrambling_test.sv(24:35): Syntax error, unexpected non-printable character with the hex value '0xe2'.
+# ** Error: (vlog-13067) scrambling_test.sv(24:36): Syntax error, unexpected non-printable character with the hex value '0x80'.
+# ** Error: (vlog-13067) scrambling_test.sv(24:37): Syntax error, unexpected non-printable character with the hex value '0x99'.
+# ** Error: (vlog-13069) ** while parsing file included at top.sv(20)
+# ** at scrambling_test.sv(24): near "b10101010": syntax error, unexpected IDENTIFIER.
+# End time: 17:58:26 on Mar 11,2025, Elapsed time: 0:00:01
+# Errors: 4, Warnings: 0
+# ** Error: C:/questasim64_10.7c/win64/vlog failed.
+# Error in macro ./run.do line 8
+# C:/questasim64_10.7c/win64/vlog failed.
+#     while executing
+# "vlog  top.sv +acc +cover  "
